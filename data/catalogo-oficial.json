@@ -1,0 +1,914 @@
+{
+ "modelos": [
+  {
+   "slug": "n260",
+   "nome": "NX 260 Evolution",
+   "url": "https://nxboats.com.br/lancha/nx260-evolution/",
+   "specs": [
+    {
+     "k": "Comprimento total",
+     "v": "7,85m"
+    },
+    {
+     "k": "Boca",
+     "v": "2,65m"
+    },
+    {
+     "k": "Altura banheiro",
+     "v": "1,50m"
+    },
+    {
+     "k": "Capacidade combustível",
+     "v": "200L"
+    },
+    {
+     "k": "Capacidade água doce",
+     "v": "95L"
+    },
+    {
+     "k": "Passageiros",
+     "v": "12 D / 00 N"
+    }
+   ],
+   "descricao": [
+    "é referência em sua categoria, oferecendo um design exclusivo e alta performance. Seu",
+    "combina inovação e sofisticação, garantindo uma experiência única em alto mar.",
+    ", a lancha NX 260 proporciona conforto e estilo inigualáveis para quem busca luxo e desempenho.",
+    ". Seu design transmite esportividade à distância e sua estética exclusiva prioriza o conforto a bordo."
+   ],
+   "fotos": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg",
+    "10.jpg",
+    "11.jpg",
+    "12.jpg",
+    "13.jpg",
+    "14.jpg",
+    "15.jpg",
+    "16.jpg"
+   ]
+  },
+  {
+   "slug": "n270",
+   "nome": "NX 270 Challenger",
+   "url": "https://nxboats.com.br/lancha/nx-270/",
+   "specs": [
+    {
+     "k": "Comprimento total",
+     "v": "8,22m"
+    },
+    {
+     "k": "Boca",
+     "v": "2,65m"
+    },
+    {
+     "k": "Altura cabine",
+     "v": "1,57m"
+    },
+    {
+     "k": "Altura banheiro",
+     "v": "1,57m"
+    },
+    {
+     "k": "Capacidade combustível",
+     "v": "200L"
+    },
+    {
+     "k": "Capacidade água doce",
+     "v": "90L"
+    },
+    {
+     "k": "Passageiros",
+     "v": "11 D / 02 N"
+    }
+   ],
+   "descricao": [
+    "A NX 270 CHALLENGER apresenta um design progressivo e inovador, que realça sua esportividade sem comprometer a praticidade. Este modelo de lancha de 27 pés exemplifica a estética sofisticada da linha NX, com contornos robustos, nítidos e precisos. Além de seu visual deslumbrante, a lancha NX 270 possui linhas expressivas desde o solário de proa até o elegante cockpit e a área gourmet na popa. Desde o primeiro olhar, a NX 270 Challenger irradia uma sedução por liberdade ilimitada, combinando estilo e funcionalidade em perfeita harmonia.",
+    "A NX 270 Challenger integra o DNA da família NX. Na categoria de lanchas 27 pés, este modelo é o mais poderoso em termos de presença e modernidade, com um interior que proporciona ainda mais luxo e um conceito de conforto nunca antes visto. Sem dúvidas, esta genuína lancha Compacta-Premium cabinada oferece tudo que você deseja como excelência em acabamento, espaço gourmet, cabine completa com cozinha, cama de casal e banheiro privativo no tamanho que você procura.",
+    "Proporcionar uma experiência única a bordo faz parte do nosso DNA, e a lancha NX 270 Challenger ilustra isso perfeitamente ao mesclar a agilidade de uma compacta-premium com o conforto aconchegante de uma cabinada. Ideal para quem busca esportividade sem abrir mão do bem-estar, este modelo de lancha de 27 pés marca um avanço notável na evolução das aquáticas em sua categoria. Desfrute de momentos inesquecíveis em alto-mar com uma vivência incomparável a bordo da NX 270 Challenger!",
+    "O sistema de fabricação da lancha NX 270 conta com o casco, convés e longarina laminados, tornando-se uma peça única: o monocasco, que oferece muito mais resistência aos mares mais revoltos e ondas gigantes. Além disso, a lancha NX 270 Challenger dispõe de um sistema de acionamento a distância dos extintores de incêndio localizados dentro do porão, permitindo uma maior segurança aos navegantes."
+   ],
+   "fotos": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg",
+    "10.jpg",
+    "11.jpg",
+    "12.jpg",
+    "13.jpg",
+    "14.jpg",
+    "15.jpg",
+    "16.jpg"
+   ]
+  },
+  {
+   "slug": "n280",
+   "nome": "NX 280 Xtreme",
+   "url": "https://nxboats.com.br/lancha/nx-280-xtreme/",
+   "specs": [
+    {
+     "k": "Comprimento total",
+     "v": "8,60m"
+    },
+    {
+     "k": "Boca",
+     "v": "2,78m"
+    },
+    {
+     "k": "Altura cabine",
+     "v": "1,67m"
+    },
+    {
+     "k": "Altura banheiro",
+     "v": "1,65m"
+    },
+    {
+     "k": "Capacidade combustível",
+     "v": "330 Litros"
+    },
+    {
+     "k": "Capacidade água doce",
+     "v": "120 Litros"
+    },
+    {
+     "k": "Passageiros",
+     "v": "14 D / 00 N"
+    }
+   ],
+   "descricao": [
+    "280 Sport Coupé é uma lancha de 28 pés que atrai olhares por onde passa. Trazendo a durabilidade característica dos modelos NX, além do acabamento de alto padrão e da comodidade inigualável, a NX 280 ainda oferece uma performance singular. Continue na página e descubra o que faz desta lancha esportiva, elegante e provocativa",
+    "A NX 280 Sport Coupé surpreende por sua capacidade de constante transformação e o seu perfil day cruiser. O novo teto rígido ajuda a determinar seu status de inigualável em sua categoria, oferecendo",
+    "o lazer da proa-aberta com a comodidade de uma semi-cabinada com banheiro privativo",
+    "acabamento premium com um layout inteligente e detalhes de alta qualidade"
+   ],
+   "fotos": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg",
+    "10.jpg",
+    "11.jpg",
+    "12.jpg",
+    "13.jpg",
+    "14.jpg",
+    "15.jpg",
+    "16.jpg"
+   ]
+  },
+  {
+   "slug": "n290",
+   "nome": "NX 290 Exclusive Edition",
+   "url": "https://nxboats.com.br/lancha/nx-290-exclusive-edition/",
+   "specs": [
+    {
+     "k": "Comprimento total",
+     "v": "8,84m"
+    },
+    {
+     "k": "Boca",
+     "v": "2,78m"
+    },
+    {
+     "k": "Altura cabine",
+     "v": "1,80m"
+    },
+    {
+     "k": "Altura banheiro",
+     "v": "1,67m"
+    },
+    {
+     "k": "Capacidade combustível",
+     "v": "330 L"
+    },
+    {
+     "k": "Capacidade água doce",
+     "v": "120 L"
+    },
+    {
+     "k": "Passageiros",
+     "v": "11 D / 04 N"
+    },
+    {
+     "k": "Motorização Inboard",
+     "v": "1x 300HP a 1x 380HP"
+    },
+    {
+     "k": "Motorização Outboard",
+     "v": "1x 300HP a 1x 350HP"
+    }
+   ],
+   "descricao": [
+    "A NX Boats busca oferecer o incrível em matéria de design e inovação em cada um dos seus modelos. A Lancha NX 290 Exclusive é um exemplo disso, com seu desenho inovador e  suas linhas estruturais provocantes que refletem nossa incansável busca pela perfeição. Com o lançamento da versão Sport Coupé, a Lancha NX 290 ganhou ainda mais em esportividade e luxuosidade.",
+    "A Lancha NX 290 Exclusive vem se tornando cada vez mais desejada no universo náutico. Oferecendo atributos como conforto, espaço e o novo TETO RÍGIDO, ela se posiciona um patamar acima de tudo que outras 29/30 pés oferecem. Seu design geométrico (casco em “V”) não apenas remete a velocidade e modernidade, como também melhora sua performance na água. Sem dúvidas, a NX 290 é uma",
+    "que definiu uma nova era de estilo, design e performance desde o seu lançamento.",
+    "trazem o toque de elegância, adrenalina e esportividade que faltava na categoria. Conheça a dinâmica de navegabilidade da Lancha NX 290 Experience e prepare-se para vivenciar momentos inesquecíveis com conforto e segurança dentro de uma embarcação que chama a atenção em qualquer lugar onde estiver."
+   ],
+   "fotos": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg",
+    "10.jpg",
+    "11.jpg",
+    "12.jpg",
+    "13.jpg",
+    "14.jpg",
+    "15.jpg",
+    "16.jpg"
+   ]
+  },
+  {
+   "slug": "n310",
+   "nome": "NX 310 Impact",
+   "url": "https://nxboats.com.br/lancha/nx-310-impact/",
+   "specs": [
+    {
+     "k": "COMPRIMENTO",
+     "v": "9,16m"
+    },
+    {
+     "k": "BOCA",
+     "v": "2,78m"
+    },
+    {
+     "k": "CALAD0",
+     "v": "0,40 cm"
+    },
+    {
+     "k": "ÁGUA",
+     "v": "120 L"
+    },
+    {
+     "k": "COMBUSTÍVEL",
+     "v": "380 L"
+    },
+    {
+     "k": "PASSAGEIROS",
+     "v": "14D / 4N"
+    }
+   ],
+   "descricao": [
+    "Com linhas modernas e design imponente, a NX310 traz o DNA da marca em cada detalhe. Um modelo pensado para quem busca viver momentos únicos a bordo, unindo estilo, espaço e performance em 31 pés de pura presença na água.",
+    "Ideal para passeios com família e amigos, a NX310 proporciona uma experiência de navegação leve e prazerosa. Sua versatilidade garante conforto em diferentes situações, reafirmando a essência da NX Boats: liberdade, luxo e confiança em cada jornada."
+   ],
+   "fotos": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg",
+    "10.jpg",
+    "11.jpg",
+    "12.jpg",
+    "13.jpg",
+    "14.jpg",
+    "15.jpg",
+    "16.jpg"
+   ]
+  },
+  {
+   "slug": "n340",
+   "nome": "NX 340 Sport Coupé",
+   "url": "https://nxboats.com.br/lancha/nx-340-sport-coupe/",
+   "specs": [
+    {
+     "k": "Comprimento total",
+     "v": "10,15m"
+    },
+    {
+     "k": "Boca",
+     "v": "3,15m"
+    },
+    {
+     "k": "Altura cabine",
+     "v": "1,83m"
+    },
+    {
+     "k": "Altura banheiro",
+     "v": "1,78m"
+    },
+    {
+     "k": "Capacidade combustível",
+     "v": "450 L"
+    },
+    {
+     "k": "Capacidade água doce",
+     "v": "150 L"
+    },
+    {
+     "k": "Passageiros",
+     "v": "15 D / 04 N"
+    },
+    {
+     "k": "Motorização Inboard",
+     "v": "2x 250HP a 2x 350HP"
+    },
+    {
+     "k": "Motorização Outboard",
+     "v": "2x 225HP a 2x 400HP"
+    }
+   ],
+   "descricao": [
+    "a única embarcação do mercado nacional que combina a amplitude de uma proa aberta com o conforto de uma cabine completa",
+    "em um projeto de 34 pés. Essa configuração exclusiva oferece mais liberdade para aproveitar as áreas externas sem abrir mão de proteção, privacidade e comodidade a bordo.",
+    "Sua entrada de ar marcante, o teto rígido e as linhas esportivas reforçam a presença imponente da embarcação. No interior, a",
+    "Apesar de sua aparência majestosa, a Lancha NX 340 Sport Coupé transmite a impressão de"
+   ],
+   "fotos": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg",
+    "10.jpg",
+    "11.jpg",
+    "12.jpg",
+    "13.jpg",
+    "14.jpg",
+    "15.jpg"
+   ]
+  },
+  {
+   "slug": "n350",
+   "nome": "NX 350 Máximus",
+   "url": "https://nxboats.com.br/lancha/nx-350-maximus/",
+   "specs": [
+    {
+     "k": "Comprimento total",
+     "v": "10,15m"
+    },
+    {
+     "k": "Boca",
+     "v": "3,15m"
+    },
+    {
+     "k": "Altura cabine",
+     "v": "2m"
+    },
+    {
+     "k": "Altura banheiro",
+     "v": "1,90m"
+    },
+    {
+     "k": "Capacidade combustível",
+     "v": "450L"
+    },
+    {
+     "k": "Capacidade água doce",
+     "v": "150L"
+    },
+    {
+     "k": "Passageiros",
+     "v": "15 D / 04 N"
+    },
+    {
+     "k": "Motorização Inboard",
+     "v": "2x 250HP a 2x 350HP"
+    },
+    {
+     "k": "Motorização Outboard",
+     "v": "2x 225HP a 2x 400HP"
+    }
+   ],
+   "descricao": [
+    "Com 10,15m de comprimento e capacidade para até 15 passageiros, a NX350 Maximus é sinônimo de espaço e praticidade. Sua estrutura milimetricamente planejada inclui detalhes como frisos em INOX, vidros temperados fumê e pré-disposição para alto-falantes na proa e targa, ideal para quem valoriza entretenimento a bordo. A embarcação combina estilo atlético com funcionalidades premium, como geleira de 80L e compartimentos para bagagem sob bancos.",
+    "A NX350 Máximus surpreende com seu painel de controle exclusivo, equipado com GPS, rádio VHF, tomadas USB e volante personalizado. O sistema de motorização dupla (até 2x400hp outboard) garante potência para navegações exigentes, enquanto o calado de 0,5m permite acesso a áreas costeiras rasas. Com itens como extintores, blowers 12V e escada de popa retrátil, a segurança é prioridade. Assim como todos os",
+    ", a Máximus é projetada para superar expectativas, consolidando-se como referência em 35 pés para quem busca luxo, performance e versatilidade."
+   ],
+   "fotos": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg",
+    "10.jpg",
+    "11.jpg",
+    "12.jpg",
+    "13.jpg",
+    "14.jpg",
+    "15.jpg",
+    "16.jpg"
+   ]
+  },
+  {
+   "slug": "n360",
+   "nome": "NX 360 Sport Coupé",
+   "url": "https://nxboats.com.br/lancha/nx-360-sport-coupe/",
+   "specs": [
+    {
+     "k": "Comprimento total",
+     "v": "10,63m"
+    },
+    {
+     "k": "Boca",
+     "v": "3,22m"
+    },
+    {
+     "k": "Altura cabine",
+     "v": "1,92m"
+    },
+    {
+     "k": "Altura banheiro",
+     "v": "1,85m"
+    },
+    {
+     "k": "Capacidade combustível",
+     "v": "600L"
+    },
+    {
+     "k": "Capacidade água doce",
+     "v": "250L"
+    },
+    {
+     "k": "Passageiros",
+     "v": "16 D / 04 N"
+    },
+    {
+     "k": "Motorização Inboard",
+     "v": "2x 250HP a 2x 350HP"
+    },
+    {
+     "k": "Motorização Outboard",
+     "v": "2x 250HP a 2x 400HP"
+    }
+   ],
+   "descricao": [
+    "A Lancha NX360 SPORT COUPÉ está entre os maiores lançamentos do mercado náutico nos últimos anos, sendo responsável por mudar os rumos da náutica no Brasil. Com sua",
+    ", a NX360 SPORT COUPÉ se destaca por apresentar superioridade em tudo que existe na sua categoria. Desde a sua proa, que abriga um",
+    "Os contornos de alta precisão e proporções esportivas da Lancha NX360 SPORT COUPÉ irradiam uma",
+    ". A proa-aberta surge impressionante, ocupando o centro das atenções, passando pelo"
+   ],
+   "fotos": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg",
+    "10.jpg",
+    "11.jpg",
+    "12.jpg",
+    "13.jpg",
+    "14.jpg",
+    "15.jpg",
+    "16.jpg"
+   ]
+  },
+  {
+   "slug": "n370",
+   "nome": "NX 370 HT Sport",
+   "url": "https://nxboats.com.br/lancha/nx-370-ht/",
+   "specs": [
+    {
+     "k": "Comprimento total",
+     "v": "10,95m"
+    },
+    {
+     "k": "Boca",
+     "v": "3,22m"
+    },
+    {
+     "k": "Calado",
+     "v": "0,60m"
+    },
+    {
+     "k": "Altura da Cabine",
+     "v": "1,92m"
+    },
+    {
+     "k": "Altura banheiro",
+     "v": "1,85m"
+    },
+    {
+     "k": "Capacidade combustível",
+     "v": "600L"
+    },
+    {
+     "k": "Capacidade água doce",
+     "v": "250L"
+    },
+    {
+     "k": "Passageiros",
+     "v": "16 D / 04 N"
+    },
+    {
+     "k": "Motorização Inboard",
+     "v": "2x 250HP a 2x 350HP"
+    },
+    {
+     "k": "Motorização Outboard",
+     "v": "2x 250HP a 2x 400HP"
+    }
+   ],
+   "descricao": [
+    ", a NX 370 HT Sport é um bom exemplo da inteligente combinação entre tecnologia, qualidade e inovação presente nos modelos da",
+    ". Ela proporciona o máximo de conforto e estabilidade na água, além de ser capaz de aguentar longas temporadas de navegação.",
+    "Sofisticação e design esportivo fazem parte do DNA da nossa marca, e é tudo o que essa embarcação transmite. Nada na categoria da NX 370 entrega tanto poder de presença com um",
+    "A Lancha NX 370HT SPORT inaugurou uma nova geração de embarcações que oferece"
+   ],
+   "fotos": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg",
+    "10.jpg",
+    "11.jpg",
+    "12.jpg",
+    "13.jpg",
+    "14.jpg",
+    "15.jpg",
+    "16.jpg"
+   ]
+  },
+  {
+   "slug": "n41",
+   "nome": "NX 41 Horizon",
+   "url": "https://nxboats.com.br/lancha/nx41-horizon/",
+   "specs": [
+    {
+     "k": "Comprimento Total",
+     "v": "12,10 metros"
+    },
+    {
+     "k": "Peso Leve/Carregado",
+     "v": "10t (leve) / 14t (carregado)"
+    },
+    {
+     "k": "Capacidade de Combustível",
+     "v": "700 L / 185 galões"
+    },
+    {
+     "k": "Capacidade de Água",
+     "v": "200 L / 53 galões"
+    },
+    {
+     "k": "Calado",
+     "v": "0,55 metros"
+    },
+    {
+     "k": "Ângulo de Dead Rise",
+     "v": "18°"
+    },
+    {
+     "k": "Motorização",
+     "v": "2x 300HP a 2x 380HP (Inboard) / 2x 400HP a 2x 600HP (Outboard) Popa"
+    }
+   ],
+   "descricao": [
+    "O design da lancha NX41 é uma verdadeira obra de arte na água. Suas linhas arrojadas e aerodinâmicas refletem a união perfeita entre forma e função. Com a exclusividade do hardtop, a NX41 combina inovação com uma estética contemporânea, proporcionando eficiência hidrodinâmica e uma presença marcante em qualquer marina. Descubra como a NX41 eleva o conceito de lancha de luxo para um novo nível.",
+    "O interior da NX41 foi cuidadosamente elaborado para oferecer o máximo em conforto e elegância. Ambientes amplos e funcionais, janelas generosas que permitem a entrada de luz natural criam uma atmosfera acolhedora e refinada. A bordo, o cockpit espaçoso convida para momentos de socialização e relaxamento, enquanto a cabine principal, a cabine de meia-nau e a sala de estar oferecem todo o conforto que você espera de uma lancha premium. Cada detalhe foi pensado para garantir uma experiência única para você e seus convidados, tornando a NX41 referência em lanchas sofisticadas.",
+    "A NX41 oferece uma variedade de configurações de motorização para atender às suas necessidades e preferências. Com opções de motores centro-rabeta (inboard) ou motores de popa (outboard), a embarcação proporciona desempenho excepcional e uma navegação suave. Navegue com segurança e desempenho incomparável com a lancha NX41 Horizon.",
+    "A lancha NX41 Horizon chega para redefinir os padrões de elegância, conforto, e desempenho no mundo náutico. Esta embarcação, fruto da paixão e expertise em lanchas de luxo, foi projetada para proporcionar experiências inesquecíveis, aliando design moderno, materiais de alta qualidade e uma atenção minuciosa a cada detalhe. Conheça a NX41, uma das melhores opções de lanchas premium no mercado."
+   ],
+   "fotos": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg",
+    "10.jpg",
+    "11.jpg",
+    "12.jpg",
+    "13.jpg",
+    "14.jpg",
+    "15.jpg",
+    "16.jpg"
+   ]
+  },
+  {
+   "slug": "n44-cc",
+   "nome": "NX 44 Pininfarina Console Center",
+   "url": "https://nxboats.com.br/lancha/nx-44-by-pininfarina-console-center/",
+   "specs": [
+    {
+     "k": "Comprimento Total",
+     "v": "14,00m"
+    },
+    {
+     "k": "Calado",
+     "v": "0,60m"
+    },
+    {
+     "k": "Deslocamento Leve",
+     "v": "12,5 toneladas"
+    },
+    {
+     "k": "Capacidade Combustível",
+     "v": "2.000L"
+    },
+    {
+     "k": "Capacidade Água",
+     "v": "400L"
+    },
+    {
+     "k": "Motorização",
+     "v": "3x Mercury 425HP ou 2x D6 440/480HP"
+    },
+    {
+     "k": "Deadrise",
+     "v": "14,3°"
+    },
+    {
+     "k": "Passageiros",
+     "v": "20 D/04 N"
+    }
+   ],
+   "descricao": [
+    "Uma popa estendida leva o comprimento total a 14 metros, enquanto as laterais rebatíveis abrem o cockpit diretamente para a água, criando uma conexão perfeita com o mar. O convés de proa alongado traz áreas de estar adicionais, ampliando o conforto a bordo e as possibilidades de relaxamento e convivência. Superfícies esculpidas, proporções dinâmicas e uma linguagem de design marcadamente automotiva definem o caráter esportivo do iate, expressando a assinatura da Pininfarina: elegância, inovação e performance.",
+    "O convés inferior foi projetado em torno de um layout aberto, maximizando a sensação de espaço na área de convivência e oferecendo uma cozinha (galley) de generosas dimensões. A área de proa pode ser configurada como espaço de refeições ou como uma cama confortável, mantendo um layout aberto e funcional. A cabine master, de boca total, conta com um banheiro espaçoso, oferecendo volumes típicos de iates maiores e elevando o nível de conforto a bordo do 44 Center Console.",
+    "A NX 44 Center Console leva a assinatura da Pininfarina em cada detalhe: superfícies esculpidas, proporções dinâmicas e uma linguagem de design marcadamente automotiva definem o caráter esportivo do iate. O resultado une elegância, inovação e performance, com espaços abertos e uma conexão direta com o mar."
+   ],
+   "fotos": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg",
+    "10.jpg",
+    "11.jpg",
+    "12.jpg",
+    "13.jpg",
+    "14.jpg",
+    "15.jpg",
+    "16.jpg"
+   ]
+  },
+  {
+   "slug": "n44",
+   "nome": "NX 44 Design by Pininfarina",
+   "url": "https://nxboats.com.br/lancha/nx44-design-by-pininfarina/",
+   "specs": [
+    {
+     "k": "Comprimento Total",
+     "v": "13,77m"
+    },
+    {
+     "k": "Boca",
+     "v": "3,86m"
+    },
+    {
+     "k": "Calado",
+     "v": "0,6m"
+    },
+    {
+     "k": "Capacidade Combustível",
+     "v": "1.000L"
+    },
+    {
+     "k": "Passageiros",
+     "v": "20 D/04 N"
+    },
+    {
+     "k": "Capacidade Água",
+     "v": "400L"
+    }
+   ],
+   "descricao": [
+    "A NX 44 by Pininfarina ostenta uma conexão contínua entre espaços internos e externos, permitindo que os navegadores experienciem plenamente o ambiente enquanto estão na água.",
+    "Projetado pela lendária casa de design italiana Pininfarina, este novo modelo de lancha 44 pés estabelece um novo padrão para a indústria náutica nas Américas, com sua mistura única de design e funcionalidade.",
+    "A lancha NX 44 by Pininfarina personifica os valores de design da nossa parceira: Elegância, Inovação e Pureza – representando uma combinação perfeita com nosso estaleiro.",
+    "Suas grandes janelas e linhas dinâmicas complementam a estética impressionante, enquanto o espaçoso cockpit e o toldo elétrico proporcionam um ambiente generoso para inúmeros momentos de entretenimento a bordo."
+   ],
+   "fotos": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg",
+    "10.jpg",
+    "11.jpg",
+    "12.jpg",
+    "13.jpg",
+    "14.jpg",
+    "15.jpg",
+    "16.jpg"
+   ]
+  },
+  {
+   "slug": "n44-fly",
+   "nome": "NX 44 Pininfarina Fly",
+   "url": "https://nxboats.com.br/lancha/nx44-design-by-pininfarina-fly/",
+   "specs": [],
+   "descricao": [
+    "A versão Fly da NX 44 by Pininfarina amplia a experiência a bordo, oferecendo um flybridge espaçoso para momentos de lazer com vista privilegiada. Combinando design imponente, sofisticação e funcionalidade, a NX 44 Fly garante conforto absoluto em cada jornada.",
+    "Projetada para quem busca exclusividade, a NX 44 Fly by Pininfarina eleva a experiência de navegação com um segundo pavimento integrado ao estilo Pininfarina. Um espaço único para desfrutar do sol, da brisa e da vista panorâmica, sem abrir mão do luxo e da performance que definem a NX Boats.",
+    "Com linhas imponentes e o charme da Pininfarina, a NX 44 Fly surpreende ao trazer um flybridge versátil e social, que amplia a experiência a bordo com visão panorâmica e momentos únicos ao ar livre. No interior, duas cabines espaçosas com banheiros privativos e acabamentos premium reafirmam o conforto e a sofisticação da NX Boats."
+   ],
+   "fotos": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg",
+    "10.jpg",
+    "11.jpg",
+    "12.jpg",
+    "13.jpg"
+   ]
+  },
+  {
+   "slug": "n50",
+   "nome": "NX 50 Invictus",
+   "url": "https://nxboats.com.br/lancha/nx-50-invictus/",
+   "specs": [
+    {
+     "k": "Comprimento total",
+     "v": "14,98m"
+    },
+    {
+     "k": "Boca",
+     "v": "4,05m"
+    },
+    {
+     "k": "Calado",
+     "v": "0,650"
+    },
+    {
+     "k": "Altura cabine",
+     "v": "2,90m"
+    },
+    {
+     "k": "Altura banheiro",
+     "v": "2,20m"
+    },
+    {
+     "k": "Capacidade combustível",
+     "v": "1.250L"
+    },
+    {
+     "k": "Passageiros",
+     "v": "24D / 07N"
+    },
+    {
+     "k": "Motorização",
+     "v": "2x 440HP a 2x 600HP - 3x 440HP"
+    }
+   ],
+   "descricao": [
+    "A lancha NX 50 Invictus combina a sofisticação com a esportividade. Seu design futurista cativa à primeira vista, e as linhas clássicas e contínuas deixam a embarcação completamente integrada. Explore os detalhes da NX 50 Invictus e tenha acesso a uma nova experiência no setor náutico através de um design e projeto que alinha alta performance, inovação e excelência estética.",
+    "O acabamento premium da lancha NX 50 Invictus está presente tanto nos estofados, quanto nos revestimentos do teto e também da lateral da embarcação. O piso e a mesa são de teca natural, sem contar o mármore italiano na mesa. Além disso, todos os inox presentes na NX 50 são exclusivos e robustos, desde os que estão presentes na cozinha, até o chuveiro na popa ou os porta-copos desenhados exclusivamente para este",
+    ". As cores claras do acabamento geral completam a soma perfeita de elementos que trazem classe e aconchego para este barco de alto nível.",
+    "A linha Yatch Séries é a mais cobiçada da história náutica dessa década. Todos os elementos das embarcações foram construídos e arquitetados para proporcionar a melhor sensação de conforto e navegabilidade. Grandiosa no tamanho e nos detalhes, a linha Yatch Séries traz um conceito de sofisticação e de permanência a bordo que coloca a mesma à frente de tudo que existe no mercado atualmente."
+   ],
+   "fotos": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg",
+    "10.jpg",
+    "11.jpg",
+    "12.jpg",
+    "13.jpg",
+    "14.jpg",
+    "15.jpg",
+    "16.jpg"
+   ]
+  },
+  {
+   "slug": "n50-fly",
+   "nome": "NX 50 Invictus Fly",
+   "url": "https://nxboats.com.br/lancha/nx50-invictus-fly/",
+   "specs": [
+    {
+     "k": "Comprimento total",
+     "v": "14,98m"
+    },
+    {
+     "k": "Calado",
+     "v": "0,650"
+    },
+    {
+     "k": "Boca",
+     "v": "4,05m"
+    },
+    {
+     "k": "Altura cabine",
+     "v": "2,90m"
+    },
+    {
+     "k": "Altura banheiro",
+     "v": "2,20m"
+    },
+    {
+     "k": "Capacidade combustível",
+     "v": "1.250L"
+    },
+    {
+     "k": "Passageiros",
+     "v": "24D / 07N"
+    },
+    {
+     "k": "Motorização",
+     "v": "2x 440HP a 2x 600HP - 3x 440HP"
+    }
+   ],
+   "descricao": [
+    "NX 50 Invictus Fly: a escolha certa para quem não se contenta com o comum",
+    ", elevados a um novo patamar. Sua silhueta com linhas modernas e esportivas impressiona até mesmo as pessoas mais exigentes quando o assunto é embarcações de alto padrão.",
+    "ideal para aqueles que querem viver a vida a bordo ao máximo usufruindo de um conforto jamais visto na categoria",
+    "A lancha Invictus NX 50 Fly redefine o conceito de design em embarcações com sua estética inovadora e funcionalidade inteligente."
+   ],
+   "fotos": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg",
+    "10.jpg",
+    "11.jpg",
+    "12.jpg",
+    "13.jpg",
+    "14.jpg",
+    "15.jpg",
+    "16.jpg"
+   ]
+  },
+  {
+   "slug": "n62",
+   "nome": "NX 62 Design by Pininfarina",
+   "url": "https://nxboats.com.br/lancha/nx62-design-by-pininfarina-fly/",
+   "specs": [],
+   "descricao": [
+    "O interior da NX62 foi cuidadosamente projetado para oferecer o máximo em conforto e funcionalidade. Seu layout inteligente otimiza cada ambiente e revela volumes generosos para a categoria. São quatro cabines bem distribuídas, que garantem privacidade e praticidade tanto para os proprietários quanto para os convidados. Materiais nobres e acabamentos refinados dão o tom da sofisticação, seguindo a linguagem estética da Pininfarina: atemporal, elegante e cheia de personalidade. Um espaço em que design e bem-estar navegam juntos.",
+    "No exterior, a NX62 mantém a mesma filosofia: maximizar espaço com esportividade e estilo. Suas linhas fluidas e marcantes disfarçam com maestria o volume interno, criando uma silhueta poderosa e contemporânea. Inspirado na linguagem automotiva, o casco apresenta superfícies esculpidas com precisão, enquanto os estofamentos de alto padrão e os acabamentos sofisticados reforçam o caráter premium da embarcação. Um projeto ousado, que eleva o padrão da categoria e entrega uma experiência náutica singular, onde desempenho e conforto se encontram em perfeita harmonia.",
+    "\"Eu queria o maior salão já visto em um barco de 60 pés, mas com a grandiosidade e a sensação de estar em um 80. Sonhava com um aproveitamento total dos espaços, com amplas janelas panorâmicas que revelassem uma visão 360o das águas, e com o maior aproveitamento de proa da categoria. Fazia questão de uma generosa plataforma de popa,integrada a um espaço gourmet amplo e a um beach club que convidasse a momentos inesquecíveis”. A NX62 nasce desse desafio: aproveitar ao máximo cada centímetro a bordo para entregar espaços internos amplos e surpreendentes. A configuração full beam permite áreas generosas, com múltiplas cabines e ambientes de convivência que oferecem conforto absoluto. Seu design esportivo e elegante não só impressiona visualmente como também favorece o desempenho. A NX62 redefine o que significa luxo, espaço e estilo em um barco de 60 pés."
+   ],
+   "fotos": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+   ]
+  }
+ ]
+}

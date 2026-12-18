@@ -57,18 +57,30 @@ export default async function ModeloPage({ params }: { params: Promise<{ slug: s
           </div>
         </section>
 
-        {m.video && (
-          <section className="bg-petroleo px-5 py-16 md:px-10 md:py-24">
-            <video
-              src={m.video}
-              poster={m.capa}
-              autoPlay
-              muted
-              loop
-              playsInline
-              aria-label={`Vídeo do ${m.nome}`}
-              className="mx-auto max-h-[80svh] w-full max-w-sm bg-black object-cover"
-            />
+        {(m.descricao.length > 0 || m.specs.length > 0) && (
+          <section className="grid gap-12 bg-creme px-5 py-20 md:grid-cols-[1.1fr_1fr] md:px-10 md:py-28">
+            <div>
+              <p className="cursiva text-3xl md:text-5xl">sobre o modelo</p>
+              <h2 className="titulo mb-8 text-[clamp(2.5rem,6vw,5rem)]">{m.nome}</h2>
+              <div className="max-w-xl space-y-4 text-base leading-relaxed">
+                {m.descricao.map((p) => (
+                  <p key={p}>{p}</p>
+                ))}
+              </div>
+            </div>
+            {m.specs.length > 0 && (
+              <div>
+                <p className="titulo mb-4 text-2xl">Ficha técnica</p>
+                <dl className="border-t border-petroleo/20">
+                  {m.specs.map((s) => (
+                    <div key={s.k} className="flex items-baseline justify-between gap-6 border-b border-petroleo/20 py-3">
+                      <dt className="text-xs uppercase tracking-[0.18em] opacity-70">{s.k}</dt>
+                      <dd className="text-right text-lg">{s.v}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+            )}
           </section>
         )}
 

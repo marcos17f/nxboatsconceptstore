@@ -11,22 +11,8 @@ export default function Modelos() {
       <ul className="grid gap-3 sm:grid-cols-2 md:gap-4 lg:grid-cols-3">
         {modelos.map((b) => (
           <li key={b.slug} className="group relative aspect-square overflow-hidden">
-            {b.video ? (
-              <video
-                src={b.video}
-                poster={b.capa}
-                autoPlay
-                muted
-                loop
-                playsInline
-                preload="metadata"
-                aria-label={b.nome}
-                className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-              />
-            ) : (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img src={b.capa} alt={b.nome} loading="lazy" className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
-            )}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={b.capa} alt={b.nome} loading="lazy" className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
             <div className="absolute inset-0 bg-gradient-to-t from-petroleo/90 via-petroleo/20 to-transparent" />
             <div className="relative flex h-full flex-col justify-end gap-3 p-6">
               <h3 className="titulo text-4xl md:text-5xl">{b.nome}</h3>

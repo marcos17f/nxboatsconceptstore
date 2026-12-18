@@ -1,28 +1,63 @@
-import fotosJson from "./modelos-fotos.json";
+import catalogo from "./catalogo-oficial.json";
 
+// Fotos, fichas técnicas e textos vêm do site oficial da NX (nxboats.com.br).
 // valorReal: preço visto em anúncio do Instagram da NX (confirmar). FICTÍCIO nos demais: substituir pelos reais.
-type Base = { slug: string; nome: string; valor: number; valorReal: boolean; video?: string };
+const precos: Record<string, { valor: number; real: boolean }> = {
+  n260: { valor: 538000, real: true },
+  n270: { valor: 578000, real: true },
+  n280: { valor: 658900, real: true },
+  n290: { valor: 752500, real: true },
+  n310: { valor: 968500, real: true },
+  n340: { valor: 749900, real: false },
+  n350: { valor: 879900, real: false },
+  n360: { valor: 1049900, real: false },
+  n370: { valor: 1199900, real: false },
+  n41: { valor: 1599900, real: false },
+  n44: { valor: 2390000, real: false },
+  "n44-cc": { valor: 2290000, real: false },
+  "n44-fly": { valor: 2690000, real: false },
+  n50: { valor: 2990000, real: false },
+  "n50-fly": { valor: 3290000, real: false },
+  n62: { valor: 7900000, real: false },
+};
 
-const base: Base[] = [
-  { slug: "n260", nome: "N260 Evolution", valor: 538000, valorReal: true, video: "/media/n260-evolution.mp4" },
-  { slug: "n270", nome: "N270 Challenger", valor: 578000, valorReal: true },
-  { slug: "n280", nome: "N280 Xtreme", valor: 658900, valorReal: true },
-  { slug: "n290", nome: "N290 Exclusive", valor: 752500, valorReal: true },
-  { slug: "n310", nome: "N310 Impact", valor: 968500, valorReal: true, video: "/media/n310-drone.mp4" },
-  { slug: "n340", nome: "N340 Sport Coupé", valor: 749900, valorReal: false },
-  { slug: "n41", nome: "N41", valor: 1049900, valorReal: false },
-  { slug: "n44-cc", nome: "N44 Center Console", valor: 1149900, valorReal: false },
-  { slug: "n44-fly", nome: "N44 Flybridge", valor: 1349900, valorReal: false },
-  { slug: "n50", nome: "N50 Invictus", valor: 1549900, valorReal: false, video: "/media/n50-invictus.mp4" },
-];
+const ordem = ["n260", "n270", "n280", "n290", "n310", "n340", "n350", "n360", "n370", "n41", "n44", "n44-cc", "n44-fly", "n50", "n50-fly", "n62"];
 
-const fotosPorSlug = fotosJson as Record<string, string[]>;
+const rotulo = (k: string) => {
+  const s = k.replace(/CALAD0/i, "Calado").trim();
+  return s.charAt(0).toUpperCase() + s.slice(1).toLowerCase();
+};
 
-export type Modelo = Base & { fotos: string[]; capa: string };
+export type Modelo = {
+  slug: string;
+  nome: string;
+  valor: number;
+  valorReal: boolean;
+  url: string;
+  specs: { k: string; v: string }[];
+  descricao: string[];
+  fotos: string[];
+  capa: string;
+};
 
-export const modelos: Modelo[] = base.map((b) => {
-  const fotos = (fotosPorSlug[b.slug] ?? []).map((f) => `/media/modelos/${b.slug}/${f}`);
-  return { ...b, fotos, capa: fotos[0] };
+export const modelos: Modelo[] = ordem.flatMap((slug) => {
+  const c = catalogo.modelos.find((m) => m.slug === slug);
+  const p = precos[slug];
+  if (!c || !p) return [];
+  const fotos = c.fotos.map((f) => `/media/modelos/${slug}/${f}`);
+  return [
+    {
+      slug,
+      nome: c.nome,
+      valor: p.valor,
+      valorReal: p.real,
+      url: c.url,
+      specs: c.specs.map((s) => ({ k: rotulo(s.k), v: s.v })),
+      descricao: c.descricao,
+      fotos,
+      capa: fotos[0],
+    },
+  ];
 });
 
 export const achaModelo = (slug: string) => modelos.find((m) => m.slug === slug);
