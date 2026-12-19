@@ -141,6 +141,9 @@ export default function Hero() {
 }
 
 // Mostrador em viewBox 300 (círculo central de raio 110, centro 150,150): aro, marcas, números e arco de progresso.
+// arredonda para o HTML do servidor e do navegador saírem idênticos
+const p = (n: number) => Math.round(n * 100) / 100;
+
 function Dial() {
   return (
     <svg viewBox="0 0 300 300" className="h-full w-full" fill="none">
@@ -152,10 +155,10 @@ function Dial() {
           return (
             <line
               key={k}
-              x1={150 + Math.sin(a) * r1}
-              y1={150 - Math.cos(a) * r1}
-              x2={150 + Math.sin(a) * 127}
-              y2={150 - Math.cos(a) * 127}
+              x1={p(150 + Math.sin(a) * r1)}
+              y1={p(150 - Math.cos(a) * r1)}
+              x2={p(150 + Math.sin(a) * 127)}
+              y2={p(150 - Math.cos(a) * 127)}
               stroke="white"
               strokeOpacity={k % 5 === 0 ? 0.9 : 0.5}
               strokeWidth="0.8"
@@ -176,8 +179,15 @@ function Dial() {
 function linha(c: { a: string; b: string }) {
   return (
     <>
-      <span className="cursiva block text-[clamp(2rem,6vw,5rem)] leading-none">{c.a}</span>
-      <span className="titulo block text-[clamp(2.4rem,9vw,8rem)]">{c.b}</span>
+      <span className="cursiva block text-[clamp(1.8rem,4.4vw,3.8rem)] leading-none opacity-90" style={{ textShadow: "0 2px 24px rgba(0,0,0,.35)" }}>
+        {c.a}
+      </span>
+      <span
+        className="mt-1 block text-[clamp(2.7rem,8vw,7.4rem)] leading-[0.95] tracking-[-0.02em]"
+        style={{ fontFamily: "var(--font-serif), serif", textShadow: "0 2px 36px rgba(0,0,0,.4)" }}
+      >
+        {c.b}
+      </span>
     </>
   );
 }

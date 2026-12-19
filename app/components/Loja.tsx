@@ -24,9 +24,11 @@ export default function Loja() {
         <video
           src="/media/loja-apresentacao.mp4"
           poster="/media/loja-apresentacao.jpg"
-          controls
+          autoPlay
+          muted
+          loop
           playsInline
-          preload="none"
+          preload="metadata"
           aria-label="Apresentação da NX Boats Concept Store"
           className="mx-auto aspect-[9/16] max-h-[80svh] w-full max-w-sm bg-black object-cover shadow-2xl"
         />
