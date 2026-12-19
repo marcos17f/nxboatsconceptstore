@@ -43,7 +43,7 @@ export default function IdiomaSeletor() {
     <div
       role="group"
       aria-label={d.nav.idioma}
-      className="fixed bottom-3 right-3 z-[85] flex items-center gap-1.5 rounded-full border border-white/20 bg-petroleo/35 p-1 backdrop-blur-md md:bottom-auto md:right-4 md:top-4"
+      className="fixed bottom-3 right-3 z-[85] flex items-center gap-1.5 rounded-full border border-white/20 bg-petroleo/35 p-1 backdrop-blur-md md:bottom-auto md:right-4 md:top-[38px]"
     >
       {ordem.map((l) => (
         <button

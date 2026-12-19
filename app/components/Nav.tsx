@@ -2,6 +2,7 @@
 import { modelos } from "@/data/modelos";
 import { useIdioma } from "@/lib/idioma";
 import DockNav, { type DockTab } from "./DockNav";
+import FaixaPrototipo from "./FaixaPrototipo";
 import IdiomaSeletor from "./IdiomaSeletor";
 
 // Modelos em destaque no painel do menu (o último item leva à grade completa)
@@ -35,6 +36,7 @@ export default function Nav() {
 
   return (
     <>
+      <FaixaPrototipo />
       <DockNav
         brand={{
           label: (

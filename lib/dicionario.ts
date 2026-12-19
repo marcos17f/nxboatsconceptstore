@@ -3,7 +3,7 @@
 export type Idioma = "pt" | "en" | "es";
 
 const pt = {
-  nav: { modelos: "Modelos", jornada: "Jornada", simulador: "Simulador", loja: "A loja", simular: "Simular", inicio: "NX Boats Concept Store, início", idioma: "Idioma", principal: "Principal", menu: "Menu", fechar: "Fechar", experiencia: "Experiência" },
+  nav: { modelos: "Modelos", jornada: "Jornada", simulador: "Simulador", loja: "A loja", simular: "Simular", inicio: "NX Boats Concept Store, início", idioma: "Idioma", principal: "Principal", menu: "Menu", fechar: "Fechar", experiencia: "Experiência", prototipo: "Protótipo", prototipoResto: "site de demonstração, não oficial. Preços e informações ilustrativos" },
   hero: {
     cenas: [
       { a: "sobre as águas,", b: "a primeira Concept Store", nome: "manhã" },
@@ -158,7 +158,7 @@ const pt = {
 export type Dict = typeof pt;
 
 const en: Dict = {
-  nav: { modelos: "Models", jornada: "Journey", simulador: "Simulator", loja: "The store", simular: "Simulate", inicio: "NX Boats Concept Store, home", idioma: "Language", principal: "Main", menu: "Menu", fechar: "Close", experiencia: "Experience" },
+  nav: { modelos: "Models", jornada: "Journey", simulador: "Simulator", loja: "The store", simular: "Simulate", inicio: "NX Boats Concept Store, home", idioma: "Language", principal: "Main", menu: "Menu", fechar: "Close", experiencia: "Experience", prototipo: "Prototype", prototipoResto: "demo website, not official. Prices and information are illustrative" },
   hero: {
     cenas: [
       { a: "on the water,", b: "the first Concept Store", nome: "morning" },
@@ -343,7 +343,7 @@ const en: Dict = {
 };
 
 const es: Dict = {
-  nav: { modelos: "Modelos", jornada: "Recorrido", simulador: "Simulador", loja: "La tienda", simular: "Simular", inicio: "NX Boats Concept Store, inicio", idioma: "Idioma", principal: "Principal", menu: "Menú", fechar: "Cerrar", experiencia: "Experiencia" },
+  nav: { modelos: "Modelos", jornada: "Recorrido", simulador: "Simulador", loja: "La tienda", simular: "Simular", inicio: "NX Boats Concept Store, inicio", idioma: "Idioma", principal: "Principal", menu: "Menú", fechar: "Cerrar", experiencia: "Experiencia", prototipo: "Prototipo", prototipoResto: "sitio de demostración, no oficial. Precios e información ilustrativos" },
   hero: {
     cenas: [
       { a: "sobre las aguas,", b: "la primera Concept Store", nome: "mañana" },
