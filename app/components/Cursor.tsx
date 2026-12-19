@@ -10,6 +10,7 @@ export default function Cursor() {
     const x = gsap.quickTo(el, "x", { duration: 0.35, ease: "power3" });
     const y = gsap.quickTo(el, "y", { duration: 0.35, ease: "power3" });
     const move = (e: MouseEvent) => {
+      el.style.opacity = "1";
       x(e.clientX);
       y(e.clientY);
     };

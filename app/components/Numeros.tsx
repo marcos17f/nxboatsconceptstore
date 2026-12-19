@@ -2,15 +2,13 @@
 import { useRef } from "react";
 import { useGSAP } from "@gsap/react";
 import { gsap } from "@/lib/gsap";
+import { useIdioma } from "@/lib/idioma";
 
-const itens = [
-  { n: 10, label: "anos de mercado" },
-  { n: 2000, label: "embarcações entregues" },
-  { n: 100, label: "famílias na NX 310 Impact em um ano" },
-];
+const valores = [10, 2000, 100];
 
 export default function Numeros() {
   const root = useRef<HTMLElement>(null);
+  const { d } = useIdioma();
 
   useGSAP(
     () => {
@@ -32,15 +30,13 @@ export default function Numeros() {
 
   return (
     <section ref={root} className="bg-creme px-5 py-24 md:px-10 md:py-36">
-      <p className="cursiva mb-12 max-w-3xl text-3xl md:text-5xl">
-        A primeira Concept Store de barcos do Brasil, com presença internacional.
-      </p>
+      <p className="cursiva mb-12 max-w-3xl text-3xl md:text-5xl">{d.numeros.frase}</p>
       <dl className="grid gap-10 md:grid-cols-3">
-        {itens.map((i) => (
-          <div key={i.label} className="flex flex-col-reverse border-t border-petroleo/30 pt-4">
-            <dt className="text-xs uppercase tracking-[0.2em] opacity-70">{i.label}</dt>
+        {valores.map((n, i) => (
+          <div key={n} className="flex flex-col-reverse border-t border-petroleo/30 pt-4">
+            <dt className="text-xs uppercase tracking-[0.2em] opacity-70">{d.numeros.itens[i]}</dt>
             <dd className="titulo text-[clamp(4rem,10vw,8rem)]">
-              +<span className="num" data-n={i.n}>{i.n.toLocaleString("pt-BR")}</span>
+              +<span className="num" data-n={n}>{n.toLocaleString("pt-BR")}</span>
             </dd>
           </div>
         ))}

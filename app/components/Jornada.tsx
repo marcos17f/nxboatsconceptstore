@@ -2,14 +2,10 @@
 import { useRef, useState } from "react";
 import { useGSAP } from "@gsap/react";
 import { gsap } from "@/lib/gsap";
+import { useIdioma } from "@/lib/idioma";
 
-// Etapas genéricas da compra. Confirmar com a NX antes de publicar.
-const etapas = [
-  { t: "Conheça", d: "Visite a Concept Store em Maringá e veja os modelos de perto." },
-  { t: "Escolha", d: "Defina o modelo e a configuração ideais para o seu uso." },
-  { t: "Financie", d: "Simule entrada e parcelas e fale com a equipe." },
-  { t: "Navegue", d: "Receba a sua NX e comece a viver a água." },
-];
+// Etapas genéricas da compra (textos no dicionário). Confirmar com a NX antes de publicar.
+const TOTAL_ETAPAS = 4;
 
 const R = 150;
 const C = 2 * Math.PI * R;
@@ -18,6 +14,8 @@ export default function Jornada() {
   const root = useRef<HTMLElement>(null);
   const arco = useRef<SVGCircleElement>(null);
   const [passo, setPasso] = useState(0);
+  const { d } = useIdioma();
+  const etapas = d.jornada.etapas;
 
   useGSAP(
     () => {
@@ -33,7 +31,7 @@ export default function Jornada() {
             end: "+=200%",
             scrub: 0.5,
             pin: true,
-            onUpdate: (s) => setPasso(Math.min(etapas.length - 1, Math.floor(s.progress * etapas.length))),
+            onUpdate: (s) => setPasso(Math.min(TOTAL_ETAPAS - 1, Math.floor(s.progress * TOTAL_ETAPAS))),
           },
         });
       });
@@ -62,8 +60,8 @@ export default function Jornada() {
         </div>
       </div>
       <div className="max-w-md">
-        <p className="cursiva text-3xl md:text-5xl">da primeira visita</p>
-        <h2 className="titulo text-[clamp(2.5rem,6vw,5rem)]">à sua entrega</h2>
+        <p className="cursiva text-3xl md:text-5xl">{d.jornada.sub}</p>
+        <h2 className="titulo text-[clamp(2.5rem,6vw,5rem)]">{d.jornada.titulo}</h2>
         <ol className="mt-8 space-y-4">
           {etapas.map((e, i) => (
             <li key={e.t} className={`transition-opacity duration-300 ${i === passo ? "opacity-100" : "opacity-35"}`}>

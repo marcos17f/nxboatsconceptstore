@@ -10,6 +10,7 @@ import Galeria from "./components/Galeria";
 import Simulador from "./components/Simulador";
 import Loja from "./components/Loja";
 import Footer from "./components/Footer";
+import AncoraAposCarga from "./components/AncoraAposCarga";
 
 export default function Home() {
   return (
@@ -28,6 +29,7 @@ export default function Home() {
         <Loja />
       </main>
       <Footer />
+      <AncoraAposCarga />
     </>
   );
 }

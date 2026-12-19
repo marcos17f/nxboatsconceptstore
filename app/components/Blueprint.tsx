@@ -2,12 +2,14 @@
 import { useRef, useState } from "react";
 import { useGSAP } from "@gsap/react";
 import { gsap, ScrollTrigger } from "@/lib/gsap";
+import { useIdioma } from "@/lib/idioma";
 
 // Artes 2000x1125 com fundo #061923. x/y em % da arte original.
 // Legendas descrevem só o que aparece nos desenhos e nas fotos oficiais. As vistas "Lazer" e "Cabines" são ilustrativas.
 type Chamada = { x: number; y: number; lado: "cima" | "baixo"; t: string; s: string };
 
-const abas: { nome: string; rotulo: string; img: string; alt: string; chamadas: Chamada[] }[] = [
+// estrutura e posições; os textos (nome, rótulo, alt, legendas) vêm do dicionário, na mesma ordem
+const estrutura: { nome: string; rotulo: string; img: string; alt: string; chamadas: Chamada[] }[] = [
   {
     nome: "Convés",
     rotulo: "Convés principal",
@@ -72,6 +74,12 @@ export default function Blueprint() {
   const st = useRef<ScrollTrigger | null>(null);
   const marcas = useRef<{ alvo: number[]; total: number }>({ alvo: [], total: 1 });
   const [tab, setTab] = useState(0);
+  const { d } = useIdioma();
+  const abas = estrutura.map((a, i) => ({
+    ...a,
+    ...d.blueprint.abas[i],
+    chamadas: a.chamadas.map((c, j) => ({ ...c, ...d.blueprint.abas[i].chamadas[j] })),
+  }));
 
   useGSAP(
     () => {
@@ -158,18 +166,18 @@ export default function Blueprint() {
     >
       <div className="grid gap-4 md:grid-cols-[1fr_26rem] md:items-end">
         <h2 className="flex flex-wrap items-baseline gap-x-4 leading-none">
-          <span className="cursiva text-[clamp(2.6rem,4.6vw,4.4rem)]">barco</span>
+          <span className="cursiva text-[clamp(2.6rem,4.6vw,4.4rem)]">{d.blueprint.t1}</span>
           <span className="text-[clamp(1.7rem,3.2vw,3rem)]" style={{ fontFamily: "var(--font-serif), serif" }}>
-            inteiro para vocês
+            {d.blueprint.t2}
           </span>
         </h2>
         <p className="text-sm leading-relaxed opacity-75 md:text-right">
-          N44 Center Console · assinatura Pininfarina nas imagens oficiais · três motores de popa. Desenhos ilustrativos.
+          {d.blueprint.texto}
         </p>
       </div>
 
       <div className="mt-3 flex items-center justify-between gap-4 border-b border-turquesa/25 pb-2">
-        <div role="tablist" aria-label="Vistas do barco" className="flex gap-6 md:gap-8">
+        <div role="tablist" aria-label={d.blueprint.aria} className="flex gap-6 md:gap-8">
           {abas.map((a, i) => (
             <button
               key={a.nome}

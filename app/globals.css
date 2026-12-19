@@ -23,7 +23,7 @@ body { background: var(--creme); color: var(--petroleo); font-family: var(--font
 .titulo { font-family: var(--font-cond); text-transform: uppercase; letter-spacing: -0.01em; line-height: 0.92; }
 .cursiva { font-family: var(--font-serif); font-style: italic; text-transform: none; letter-spacing: 0; }
 
-.cursor { position: fixed; left: 0; top: 0; width: 34px; height: 34px; margin: -17px 0 0 -17px; border: 1px solid #fff; border-radius: 9999px; pointer-events: none; z-index: 60; mix-blend-mode: difference; }
+.cursor { opacity: 0; transition: opacity 0.3s; position: fixed; left: 0; top: 0; width: 34px; height: 34px; margin: -17px 0 0 -17px; border: 1px solid #fff; border-radius: 9999px; pointer-events: none; z-index: 60; mix-blend-mode: difference; }
 @media (hover: none), (pointer: coarse) { .cursor { display: none; } }
 
 input[type="range"] { accent-color: var(--laranja); }
@@ -37,3 +37,17 @@ input[type="range"] { accent-color: var(--laranja); }
 .bp[data-tab="0"] :is(.bp-img-1, .bp-img-2, .bp-grupo-1, .bp-grupo-2),
 .bp[data-tab="1"] :is(.bp-img-0, .bp-img-2, .bp-grupo-0, .bp-grupo-2),
 .bp[data-tab="2"] :is(.bp-img-0, .bp-img-1, .bp-grupo-0, .bp-grupo-1) { opacity: 0; visibility: hidden; }
+
+/* botões em pílula, no mesmo efeito dos outros sites: sobem 2px e mudam de cor ao passar o mouse */
+.btn { display: inline-block; border-radius: 9999px; padding: 0.8rem 1.7rem; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; transition: transform 0.25s, background-color 0.25s, color 0.25s, border-color 0.25s; }
+.btn:hover { transform: translateY(-2px); }
+.btn-laranja { background: var(--laranja); color: var(--petroleo); }
+.btn-laranja:hover { background: #fff; }
+.btn-claro { background: var(--creme); color: var(--petroleo); }
+.btn-claro:hover { background: var(--turquesa); color: #fff; }
+.btn-borda { border: 1px solid currentColor; }
+.btn-borda:hover { background: var(--creme); color: var(--petroleo); border-color: var(--creme); }
+.btn-chip { border: 1px solid rgba(246,241,231,.35); padding: 0.55rem 1.2rem; color: var(--creme); }
+.btn-chip:hover { border-color: var(--creme); }
+.btn-chip[aria-pressed="true"] { background: var(--laranja); border-color: var(--laranja); color: var(--petroleo); }
+

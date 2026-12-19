@@ -2,6 +2,7 @@
 import { useRef } from "react";
 import { useGSAP } from "@gsap/react";
 import { gsap } from "@/lib/gsap";
+import { useIdioma } from "@/lib/idioma";
 
 // Projeção simples (lon/lat -> viewBox 800x700, 50px por grau). Costa aproximada, só ilustrativa.
 const proj = ([lon, lat]: [number, number]) => `${((lon + 57) * 50).toFixed(0)},${((-20 - lat) * 50).toFixed(0)}`;
@@ -19,16 +20,18 @@ const maringa: [number, number] = [-51.94, -23.42];
 const saoPaulo: [number, number] = [-46.63, -23.55];
 const sul: [number, number] = [-49.27, -25.43];
 
+// posições; os nomes e descrições vêm do dicionário (mesma ordem)
 const paradas = [
-  { nome: "Maringá", desc: "Concept Store NX", p: maringa, forte: true },
-  { nome: "Sul do Brasil", desc: "Entregas e eventos", p: sul },
-  { nome: "São Paulo", desc: "SPBS 2026", p: saoPaulo },
+  { p: maringa, forte: true },
+  { p: sul, forte: false },
+  { p: saoPaulo, forte: false },
 ];
 
 const rota = `M${proj(maringa)} Q${xy([-50.3, -25.2]).join(",")} ${proj(sul)} Q${xy([-48, -25]).join(",")} ${proj(saoPaulo)}`;
 
 export default function Mapa() {
   const root = useRef<HTMLElement>(null);
+  const { d } = useIdioma();
 
   useGSAP(
     () => {
@@ -56,21 +59,21 @@ export default function Mapa() {
     <section ref={root} className="bg-creme px-5 py-24 md:px-10 md:py-36">
       <div className="grid items-center gap-10 md:grid-cols-[1fr_1.3fr]">
         <div>
-          <p className="cursiva text-3xl md:text-5xl">de Maringá</p>
-          <h2 className="titulo mb-8 text-[clamp(2.5rem,6vw,5rem)]">para o Brasil</h2>
+          <p className="cursiva text-3xl md:text-5xl">{d.mapa.sub}</p>
+          <h2 className="titulo mb-8 text-[clamp(2.5rem,6vw,5rem)]">{d.mapa.titulo}</h2>
           <ul className="space-y-4">
-            {paradas.map((s) => (
-              <li key={s.nome} className="flex items-baseline gap-3 border-t border-petroleo/20 pt-3">
+            {paradas.map((s, i) => (
+              <li key={i} className="flex items-baseline gap-3 border-t border-petroleo/20 pt-3">
                 <span className={`h-2.5 w-2.5 shrink-0 rounded-full ${s.forte ? "bg-laranja" : "bg-turquesa"}`} aria-hidden />
-                <span className="titulo text-xl">{s.nome}</span>
-                <span className="text-sm opacity-70">{s.desc}</span>
+                <span className="titulo text-xl">{d.mapa.paradas[i].nome}</span>
+                <span className="text-sm opacity-70">{d.mapa.paradas[i].desc}</span>
               </li>
             ))}
           </ul>
-          <p className="mt-6 text-xs opacity-50">Mapa ilustrativo, posições aproximadas.</p>
+          <p className="mt-6 text-xs opacity-50">{d.mapa.nota}</p>
         </div>
 
-        <svg viewBox="0 0 800 700" role="img" aria-label="Mapa ilustrado do Sul e Sudeste do Brasil com Maringá, o Sul do Brasil e São Paulo" className="w-full rounded-sm">
+        <svg viewBox="0 0 800 700" role="img" aria-label={d.mapa.alt} className="w-full rounded-sm">
           <rect width="800" height="700" fill="#cfe9e4" />
           {[0, 1, 2].map((i) => (
             <path key={i} d={terra} fill="none" stroke="#9ccfc7" strokeWidth={14 + i * 14} strokeOpacity={0.35 - i * 0.1} strokeLinejoin="round" />
@@ -84,13 +87,13 @@ export default function Mapa() {
             <text y="-46" textAnchor="middle" fontSize="12" fill="#8a7a58" stroke="none">N</text>
           </g>
           <path className="rota" d={rota} pathLength={1} strokeDasharray="1" fill="none" stroke="#e8743b" strokeWidth="2.5" strokeLinecap="round" style={{ strokeDasharray: "0.012 0.012" }} />
-          {paradas.map((s) => {
+          {paradas.map((s, i) => {
             const [x, y] = xy(s.p);
             return (
-              <g key={s.nome} className="pin">
+              <g key={i} className="pin">
                 <circle cx={x} cy={y} r={s.forte ? 11 : 8} fill={s.forte ? "#e8743b" : "#2bb3a8"} stroke="#fff" strokeWidth="3" />
                 <text x={x + 16} y={y + 5} fontSize="20" fontStyle="italic" fontFamily="var(--font-serif), serif" fill="#0a2430">
-                  {s.nome}
+                  {d.mapa.paradas[i].nome}
                 </text>
               </g>
             );

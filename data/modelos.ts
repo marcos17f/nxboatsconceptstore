@@ -1,4 +1,5 @@
 import catalogo from "./catalogo-oficial.json";
+import dimsJson from "./modelos-dims.json";
 
 // Fotos, fichas técnicas e textos vêm do site oficial da NX (nxboats.com.br).
 // valorReal: preço visto em anúncio do Instagram da NX (confirmar). FICTÍCIO nos demais: substituir pelos reais.
@@ -28,7 +29,19 @@ const rotulo = (k: string) => {
   return s.charAt(0).toUpperCase() + s.slice(1).toLowerCase();
 };
 
+// grupos para o filtro da home: tamanho (ate9 = até 9 m, m10 = 10 a 11 m, m12 = 12 m ou mais) e linhas especiais
+const grupos: Record<string, "ate9" | "m10" | "m12"> = {
+  n260: "ate9", n270: "ate9", n280: "ate9", n290: "ate9", n310: "ate9",
+  n340: "m10", n350: "m10", n360: "m10", n370: "m10",
+  n41: "m12", n44: "m12", "n44-cc": "m12", "n44-fly": "m12", n50: "m12", "n50-fly": "m12", n62: "m12",
+};
+const pininfarina = new Set(["n44", "n44-cc", "n44-fly", "n62"]);
+const fly = new Set(["n44-fly", "n50-fly", "n62"]);
+
 export type Modelo = {
+  grupo: "ate9" | "m10" | "m12";
+  pininfarina: boolean;
+  fly: boolean;
   slug: string;
   nome: string;
   valor: number;
@@ -38,6 +51,10 @@ export type Modelo = {
   descricao: string[];
   fotos: string[];
   capa: string;
+  /** miniatura (720px) da capa, para os cards */
+  thumb: string;
+  /** [largura, altura] de cada foto, na mesma ordem de `fotos` */
+  dims: [number, number][];
 };
 
 export const modelos: Modelo[] = ordem.flatMap((slug) => {
@@ -48,6 +65,9 @@ export const modelos: Modelo[] = ordem.flatMap((slug) => {
   return [
     {
       slug,
+      grupo: grupos[slug],
+      pininfarina: pininfarina.has(slug),
+      fly: fly.has(slug),
       nome: c.nome,
       valor: p.valor,
       valorReal: p.real,
@@ -56,6 +76,8 @@ export const modelos: Modelo[] = ordem.flatMap((slug) => {
       descricao: c.descricao,
       fotos,
       capa: fotos[0],
+      thumb: `/media/modelos/${slug}/thumb.jpg`,
+      dims: c.fotos.map((f) => (dimsJson as unknown as Record<string, Record<string, [number, number]>>)[slug]?.[f] ?? [4, 3]),
     },
   ];
 });
