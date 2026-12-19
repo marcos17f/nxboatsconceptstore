@@ -156,7 +156,7 @@ export default function Hero() {
       <p className="absolute bottom-5 left-5 text-[10px] font-medium uppercase tracking-[0.3em] text-white/90 [text-shadow:0_1px_8px_rgba(10,36,48,0.9)] md:left-10">
         {d.hero.local}
       </p>
-      <p className="absolute bottom-5 right-5 text-[10px] font-medium uppercase tracking-[0.3em] text-white/90 [text-shadow:0_1px_8px_rgba(10,36,48,0.9)] md:right-10">
+      <p className="absolute bottom-5 right-5 hidden text-[10px] font-medium uppercase tracking-[0.3em] text-white/90 [text-shadow:0_1px_8px_rgba(10,36,48,0.9)] md:right-10 md:block">
         {d.hero.rolar}
       </p>
     </section>

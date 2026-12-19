@@ -192,7 +192,7 @@ export default function Blueprint() {
             </button>
           ))}
         </div>
-        <div className="flex items-center gap-3 text-[10px] uppercase tracking-[0.2em] text-creme/60">
+        <div className="hidden items-center gap-3 text-[10px] uppercase tracking-[0.2em] text-creme/60 sm:flex">
           <svg viewBox="0 0 60 20" className="hidden h-4 w-12 text-turquesa sm:block" fill="none" stroke="currentColor" strokeWidth="1.2" aria-hidden>
             <path d="M2 13 L10 17 L50 17 L58 8 L40 8 L34 3 L18 3 L16 8 L6 9 Z" />
           </svg>

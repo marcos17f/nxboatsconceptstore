@@ -46,8 +46,10 @@ export default function DockNav({
         setMob(false);
       }
     };
+    const y0 = window.scrollY;
     const close = () => {
       if (!mob) setOpen(null);
+      else if (Math.abs(window.scrollY - y0) > 40) setMob(false);
     };
     document.addEventListener("pointerdown", away);
     document.addEventListener("keydown", esc);
