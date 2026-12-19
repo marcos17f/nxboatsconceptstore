@@ -18,11 +18,14 @@ export default function DockNav({
   tabs,
   cta,
   textos,
+  centro,
 }: {
   brand: { label: ReactNode; href: string; aria: string };
   tabs: DockTab[];
   cta: DockCta;
   textos: { aria: string; menu: string; fechar: string };
+  /** quantas abas ficam antes do logo; o logo fica no meio e o resto à direita (só no computador) */
+  centro?: number;
 }) {
   const [open, setOpen] = useState<number | null>(null);
   const [hover, setHover] = useState(0);
@@ -76,7 +79,7 @@ export default function DockNav({
     <div className="dk-wrap">
       <div
         ref={ref}
-        className={`dk${panel ? " dk-open" : ""}${mob ? " dk-mob" : ""}`}
+        className={`dk${panel ? " dk-open" : ""}${mob ? " dk-mob" : ""}${centro !== undefined ? " dk-centro" : ""}`}
         style={{ ["--dk-w" as string]: panel ? `${WIDTH[panel.type]}px` : undefined }}
       >
         <div className="dk-bar" role="navigation" aria-label={textos.aria}>
@@ -88,7 +91,7 @@ export default function DockNav({
               <button
                 key={t.label}
                 type="button"
-                className={`dk-tab${open === i ? " on" : ""}`}
+                className={`dk-tab${open === i ? " on" : ""}${centro === undefined ? "" : i < centro ? " dk-l" : " dk-r"}`}
                 aria-expanded={open === i}
                 onClick={() => {
                   setHover(0);
@@ -99,7 +102,7 @@ export default function DockNav({
                 {chev}
               </button>
             ) : (
-              <a key={t.label} className="dk-tab" href={t.href} onClick={go}>
+              <a key={t.label} className={`dk-tab${centro === undefined ? "" : i < centro ? " dk-l" : " dk-r"}`} href={t.href} onClick={go}>
                 {t.label}
               </a>
             ),

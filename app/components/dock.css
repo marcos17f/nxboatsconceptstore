@@ -74,9 +74,19 @@
 }
 
 /* NX: logo na barra do dock */
-.dk-brand img{display:block;height:26px;width:auto}
+.dk-brand{display:flex;align-items:center}
+.dk-brand img{display:block;height:30px;width:auto}
 @media(max-width:720px){.dk .dk-lang button{padding:6px 7px}}
 
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
   .dk{background:linear-gradient(180deg,rgba(13,48,64,.95),rgba(6,25,35,.98))}
+}
+
+/* logo centralizado entre os links (computador) */
+@media(min-width:721px){
+  .dk-centro .dk-bar .dk-l{order:1}
+  .dk-centro .dk-bar .dk-brand{order:2;padding:4px 26px}
+  .dk-centro .dk-bar .dk-brand img{height:38px}
+  .dk-centro .dk-bar .dk-r{order:3}
+  .dk-centro .dk-bar .dk-cta{order:4}
 }

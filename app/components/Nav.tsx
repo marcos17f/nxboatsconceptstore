@@ -38,6 +38,7 @@ export default function Nav() {
     <>
       <FaixaPrototipo />
       <DockNav
+        centro={2}
         brand={{
           label: (
             // eslint-disable-next-line @next/next/no-img-element
